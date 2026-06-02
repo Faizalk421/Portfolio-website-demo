@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Faizal Khan is a front-end web developer building responsive, polished websites and web interfaces.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js?v=2" defer></script>
+    <title>Faizal Khan | Front-End Web Developer</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Faizal Khan home">
+                <span class="brand-mark">FK</span>
+                <span>Faizal Khan</span>
+            </a>
+
+            <nav class="site-nav" id="primary-menu" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <label class="theme-switcher" for="theme-toggle">
+                    <span>Theme</span>
+                    <span class="switch-label">
+                        <input type="checkbox" id="theme-toggle" class="switch-checkbox" aria-label="Use dark theme">
+                        <span class="slider"></span>
+                    </span>
+                </label>
+
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Front-End Developer in Ulhasnagar</p>
+                    <h1>Building clean, responsive websites that feel sharp and easy to use.</h1>
+                    <p class="hero-subtitle">
+                        I create modern web experiences with HTML, CSS, and JavaScript, focusing on strong layouts,
+                        clear interactions, and dependable performance across devices.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">View Projects</a>
+                        <a class="btn btn-secondary" href="#contact">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-media" aria-label="Portrait of Faizal Khan">
+                    <img src="images/smile.jpeg" alt="Faizal Khan">
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        Available for web projects
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats" aria-label="Professional highlights">
+            <div class="container stats-grid">
+                <div>
+                    <strong>HTML</strong>
+                    <span>Semantic structure</span>
+                </div>
+                <div>
+                    <strong>CSS</strong>
+                    <span>Responsive layouts</span>
+                </div>
+                <div>
+                    <strong>JavaScript</strong>
+                    <span>Interactive interfaces</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container split-layout">
+                <div>
+                    <p class="section-kicker">About</p>
+                    <h2>Thoughtful websites with practical front-end craft.</h2>
+                </div>
+                <div class="rich-text">
+                    <p>
+                        Hello, I am Faizal Khan, a web developer based in Ulhasnagar. I enjoy turning ideas into
+                        polished browser experiences that are clear, responsive, and comfortable to use.
+                    </p>
+                    <p>
+                        My focus is front-end development with HTML, CSS, and JavaScript. I care about details like
+                        spacing, accessibility, mobile behavior, and code that is easy to improve as a project grows.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section-muted">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Skills</p>
+                    <h2>Services I can help with</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>Responsive Websites</h3>
+                        <p>Flexible layouts that work cleanly on mobile, tablet, and desktop screens.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>UI Implementation</h3>
+                        <p>Careful HTML and CSS implementation with polished spacing, typography, and states.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>JavaScript Interactions</h3>
+                        <p>Lightweight features like menus, forms, theme switching, and dynamic content rendering.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Projects</p>
+                    <h2>Selected work</h2>
+                </div>
+                <div class="projects-container" aria-live="polite"></div>
+                <div class="project-detail" id="project-detail" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container contact-grid">
+                <div>
+                    <p class="section-kicker">Contact</p>
+                    <h2>Have a website idea or project?</h2>
+                    <p class="contact-copy">
+                        Send a message with a few details and I will get back to you. I am open to portfolio sites,
+                        small business websites, and front-end improvements.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:faizalkhan@example.com">faizalkhan@example.com</a>
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                </div>
+
+                <form id="contact-form" action="https://formspree.io/f/mqejrwly" method="POST">
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="5" placeholder="Tell me about your project" required></textarea>
+                    </div>
+                    <div id="form-status"></div>
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Faizal Khan. All rights reserved.</p>
+            <a href="#home">Back to top</a>
+        </div>
+    </footer>
+</body>
+
+</html>
